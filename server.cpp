@@ -12,7 +12,7 @@
 
 using namespace std;
 
-#define PORT 8082
+#define PORT 8081 //Change this port for the second server to 8082
 
 map<string, vector<SOCKET>> rooms;
 mutex rooms_mutex;
